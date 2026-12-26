@@ -90,8 +90,6 @@ currently_learning: [Node.js, Express, PostgreSQL, REST APIs]
 
 ## 📊 Activity & Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Prasadboy-ux&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prasadboy-ux&layout=compact&theme=default&hide_border=true)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Prasadboy-ux&theme=default&hide_border=true)
 
 ---
@@ -100,8 +98,7 @@ currently_learning: [Node.js, Express, PostgreSQL, REST APIs]
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/prakash-prasad-550a1a1a8/)
 - 💬 [WhatsApp](https://wa.me/62876388215)
-- 📧 Add your email here if you want it public
-
+- 📧 [mastereditor11@gmail.com](mailto:mastereditor11@gmail.com)
 ---
 
 <p align="center">
